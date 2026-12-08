@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rubblehop by BigMeco. Outrun a cave-in, dodge traps and pick your own route through a hand-drawn dungeon.">
+  <meta name="theme-color" content="#211b32">
+  <link rel="canonical" href="https://bigmeco.github.io/rubblehop/">
+  <link rel="icon" href="icon.png" type="image/png">
+  <title>Rubblehop · BigMeco</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #211b32;
+      --panel: #312942;
+      --ink: #fff4df;
+      --muted: #e0d4ea;
+      --line: #615371;
+      --accent: #d6e3a1;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; font: 1rem/1.6 system-ui, sans-serif; color: var(--ink); background: var(--background); }
+    a { color: inherit; text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid #ffc883; outline-offset: 4px; }
+    .frame { max-width: 70rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
+    header .frame, footer .frame { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .7rem 1.5rem; padding-block: 1.15rem; }
+    header { border-bottom: 1px solid var(--line); }
+    .studio { display: inline-flex; align-items: center; gap: .7rem; font-weight: 750; letter-spacing: .025em; }
+    .studio img { width: 2.35rem; height: 2.35rem; border-radius: .7rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; font-size: .95rem; }
+    .hero { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); align-items: center; gap: clamp(1.4rem, 5vw, 4rem); padding-block: clamp(1.6rem, 6.5vw, 4.5rem); }
+    h1, h2, h3, p { margin-block: 0; }
+    h1 { font-size: clamp(2.85rem, 6.3vw, 5.1rem); font-weight: 850; line-height: 1; letter-spacing: -.06em; }
+    h1 + p { margin-top: 1rem; font-size: clamp(1.1rem, 2vw, 1.25rem); max-width: 32ch; }
+    h2 { font-size: clamp(1.4rem, 3vw, 1.85rem); line-height: 1.22; letter-spacing: -.02em; }
+    h3 { font-size: 1.06rem; }
+    p { color: var(--muted); }
+    .art { width: 100%; height: auto; border-radius: 1.25rem; border: 1px solid var(--line); box-shadow: 0 1.2rem 2.8rem #110d1c80; }
+    .action { display: inline-block; margin-top: 1.35rem; padding: .68rem 1.1rem; color: #211b32; background: var(--accent); border-radius: .75rem; font-weight: 800; text-decoration: none; }
+    .action:hover { background: #e6edc4; }
+    .details { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-block: .1rem 2.4rem; }
+    .details article { padding: 1rem 1.15rem; background: var(--panel); border: 1px solid var(--line); border-radius: 1rem; }
+    .details p, .disclosure p { margin-top: .4rem; }
+    .disclosure { border-top: 1px solid var(--line); max-width: 70ch; padding-block: 1.6rem; }
+    .translation { margin-top: .65rem; }
+    footer { border-top: 1px solid var(--line); }
+    footer p { font-size: .95rem; }
+    @media (max-width: 44rem) {
+      .hero { grid-template-columns: 1fr; }
+      .details { grid-template-columns: 1fr; gap: .65rem; margin-bottom: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="frame">
+      <div class="studio"><img src="icon.png" width="512" height="512" alt="">BigMeco</div>
+      <nav aria-label="App information">
+        <a href="#ru" lang="ru">Русский</a>
+        <a href="https://bigmeco.github.io/rubblehop-privacy/">Privacy policy</a>
+      </nav>
+    </div>
+  </header>
+  <main class="frame">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <h1 id="title">Rubblehop</h1>
+        <p>Outrun a cave-in, dodge traps and pick your own route through a hand-drawn dungeon.</p>
+        <a class="action" href="https://play.google.com/store/apps/details?id=com.bigmeco.rubblehop">Get it on Google Play</a>
+      </div>
+      <img class="art" src="key-art.png" alt="Topik runs toward an illuminated stone arch as the cavern caves in." width="1024" height="500">
+    </section>
+    <section class="details" aria-label="Gameplay">
+      <article><h3>Choose a route</h3><p>Take the safer passage or risk a detour for a few more coins.</p></article>
+      <article><h3>Unlock heroes</h3><p>Jump across a gap, block a hit or swap places with an enemy.</p></article>
+      <article><h3>Beat your best run</h3><p>See where your route ended and try to go farther next time.</p></article>
+    </section>
+    <section class="disclosure" aria-labelledby="play-games">
+      <h2 id="play-games">Google Play Games</h2>
+      <p>On Android, Play Games sign-in enables online leaderboards. Rubblehop uses your Play Games profile ID to identify your row and sends your run distance to Google for ranking. You can play without signing in.</p>
+    </section>
+    <section lang="ru" id="ru" class="disclosure" aria-labelledby="russian">
+      <h2 id="russian">Обгони обвал</h2>
+      <p>Rubblehop — аркадная игра про забеги по рисованному подземелью. Выбирай маршрут, уворачивайся от ловушек и открывай героев с разными способностями.</p>
+      <p>Вход через Google Play Games нужен для онлайн-рейтинга. Игра использует идентификатор профиля, чтобы выделить вашу строку, и передаёт Google дистанцию забега. Играть можно и без входа.</p>
+      <p class="translation"><a href="https://bigmeco.github.io/rubblehop-privacy/#ru">Политика конфиденциальности</a></p>
+    </section>
+  </main>
+  <footer>
+    <div class="frame">
+      <p>Rubblehop by BigMeco</p>
+      <nav aria-label="Support">
+        <a href="https://bigmeco.github.io/rubblehop-privacy/">Privacy policy</a>
+        <a href="mailto:bigmecoprog@gmail.com">Contact support</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
